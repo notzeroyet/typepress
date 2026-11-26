@@ -59,6 +59,13 @@ Your designs are made in your own browser, on your own computer. Nothing is uplo
 - [Listing Collector for Etsy](https://github.com/notzeroyet/listing-collector-for-etsy): a Chrome extension that saves Etsy listings into research lists.
 - [Etsy profit calculator](https://notzeroyet.com/etsy-print-on-demand-profit-calculator/): free on notzeroyet.com.
 
+## A Community Worth Knowing
+
+If you want coaching and weekly niche research on top of these free tools, I'm a member of
+[Merch Mastermind](https://www.skool.com/merch-mastermind), Philip Anders's Skool community for Amazon Merch and
+Etsy sellers, and I've gotten a lot of value out of it. It's a paid community and I'm not affiliated with it, I'm
+sharing it because good work in print on demand deserves to be passed along. Linked here with Philip's permission.
+
 ## Support
 
 This tool is free, and it stays free. If it helped you, you can [buy me a boba on Ko-fi](https://ko-fi.com/derekryans). Your support is highly
